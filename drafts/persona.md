@@ -28,3 +28,19 @@ Sam is a socially active young Pittsburgh resident who spends weekends out with 
     - part of their routine
     - affordable
 --------------------------
+## Digital Habits & Footprint
+- Heavy Instagram and TikTok user
+- Watches:
+    - Pittsburgh food creators
+    - nightlife clips
+    - trending local spots
+    - sports clips
+- Rarely searches, but instead:
+    - reacts to what they see
+    - follows what friends are doing
+    - finds things organically through these follows or through their own feed
+- Engages more with:
+    - short form video
+    - crowd energy
+    - "in the moment" content
+--------------------------
