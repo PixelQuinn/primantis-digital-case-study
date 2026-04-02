@@ -44,3 +44,19 @@ Sam is a socially active young Pittsburgh resident who spends weekends out with 
     - crowd energy
     - "in the moment" content
 --------------------------
+## Motivations & Goals
+- Wants places that feel:
+    - social
+    - energetic
+    - "part of the city"
+- Values:
+    - affordability
+    - portion size
+    - recognizable, reliable food
+- Enjoys:
+    - places tied to Pittsburgh culture
+    - spots that feel authentic, not corporate
+- Looks for:
+    - easy group decisions
+    - somewhere everyone agrees on
+--------------------------
