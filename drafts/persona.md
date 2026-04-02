@@ -11,3 +11,20 @@ Sam is a socially active young Pittsburgh resident who spends weekends out with 
 - Education: Recent Bachelor Graduate
 - Lifestyle: Social, Steelers Superfan, City Oriented, Moderately Budget Conscious 
 --------------------------
+## Behaviors
+- Goes out 2 to 4 times per week, espescially Thursday to Saturday
+- Frequently chooses places based on:
+    - group plans
+    - convenience
+    - atmosphere
+- Attends:
+    - Steelers, Pens, and Pirates game events
+    - bar nights and casual dinners
+- Makes last minute decisions:
+    - "Where are we going tonight?"
+- Returns to places that feels:
+    - fun
+    - consistent
+    - part of their routine
+    - affordable
+--------------------------
