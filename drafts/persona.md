@@ -1,8 +1,8 @@
 # Persona: South Side Sam
---------------------------
+---
 ## Overview
 Sam is a socially active young Pittsburgh resident who spends weekends out with friends, keeps up with local spots, and values affordable, high-energy environments. Going out is less about the food itself and more about the overall experience; the vibe, the people, and whether it feels like somewhere worth going back to or bringing others.
---------------------------
+---
 ## Demographics
 - Age: 24
 - Location: South Side Pitt
@@ -10,7 +10,7 @@ Sam is a socially active young Pittsburgh resident who spends weekends out with 
 - Income: Approximately $50,000-$60,000 annually
 - Education: Recent Bachelor Graduate
 - Lifestyle: Social, Steelers Superfan, City Oriented, Moderately Budget Conscious 
---------------------------
+---
 ## Behaviors
 - Goes out 2 to 4 times per week, espescially Thursday to Saturday
 - Frequently chooses places based on:
@@ -27,7 +27,7 @@ Sam is a socially active young Pittsburgh resident who spends weekends out with 
     - consistent
     - part of their routine
     - affordable
---------------------------
+---
 ## Digital Habits & Footprint
 - Heavy Instagram and TikTok user
 - Watches:
@@ -43,7 +43,7 @@ Sam is a socially active young Pittsburgh resident who spends weekends out with 
     - short form video
     - crowd energy
     - "in the moment" content
---------------------------
+---
 ## Motivations & Goals
 - Wants places that feel:
     - social
@@ -59,7 +59,7 @@ Sam is a socially active young Pittsburgh resident who spends weekends out with 
 - Looks for:
     - easy group decisions
     - somewhere everyone agrees on
---------------------------
+---
 ## Pain Points
 - Avoids places that feel:
     - "outdated"
@@ -73,7 +73,7 @@ Sam is a socially active young Pittsburgh resident who spends weekends out with 
     - "his type of scene"
 - Has too many options:
     - this curates low loyalty by default
---------------------------
+---
 ## Relationship to Primanti Bros.
 - Grew up hearing about it
 - Assosciates it with:
