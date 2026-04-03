@@ -60,3 +60,17 @@ Sam is a socially active young Pittsburgh resident who spends weekends out with 
     - easy group decisions
     - somewhere everyone agrees on
 --------------------------
+## Pain Points
+- Avoids places that feel:
+    - "outdated"
+    - empty or low energy
+    - inconsistent across visits
+- Gets turned off by:
+    - overly generic promotions
+    - lack of personality online
+- May not see a legacy brand as:
+    - exciting
+    - "his type of scene"
+- Has too many options:
+    - this curates low loyalty by default
+--------------------------
