@@ -106,6 +106,27 @@ Customer reviews suggest that food, service, and atmosphere consistency still ma
 
 ## 30-60-90 Day Plan
 
+### First 30 Days
+- Define channel roles clearly across Instagram, TikTok, Facebook, website, and rewards
+- Audit and clean up outdated links and promotional inconsistencies
+- Establish 3 to 4 recurring content pillars centered on sports, social energy, local culture, and real customer experience
+- Create basic community management guidelines for comment responses, customer questions, and sentiment monitoring
+- Refresh FanFare messaging so the loyalty value is easier to understand at a glance
+
+### Days 31–60
+- Launch a more consistent TikTok and Instagram posting cadence built around platform-native short-form content
+- Increase active comment interaction on Facebook and high-engagement Instagram posts
+- Integrate more social proof into the website or loyalty flow where possible
+- Use review insights to identify recurring service and experience pain points at key locations
+- Test content that shows real crowd energy, behind-the-scenes activity, and occasion-based visits rather than only promotions
+
+### Days 61–90
+- Evaluate which content pillars are driving the strongest engagement and repeatable performance
+- Refine posting cadence and community strategy based on observed results
+- Expand loyalty messaging beyond sign-up and balance-checking
+- Develop simple repeat-visit campaigns tied to sports, social occasions, or neighborhood identity
+- Build a more connected digital loop in which discovery content, ordering, rewards, and repeat behavior reinforce one another
+
 ---
 
 ## Executive Summary
