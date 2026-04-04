@@ -2,9 +2,23 @@
 
 ## Business Context
 
+Primanti Bros. is one of Pittsburgh’s most recognizable restaurant brands, with strong local awareness, long-standing cultural relevance, and a clear association with the city’s sports, nightlife, and working-class identity. Its digital presence reflects that legacy through sports-driven content, food promotions, bar-focused imagery, and loyalty-based calls to action.
+
+At the same time, the Pittsburgh dining landscape is highly competitive and increasingly shaped by digital behavior. Younger customers are more likely to discover places through short-form content, social proof, peer visibility, and convenience-driven digital experiences than through legacy reputation alone. In that environment, brand awareness is still valuable, but it is no longer enough by itself to guarantee repeat preference.
+
+This creates a meaningful challenge for Primanti Bros. The brand remains well known and culturally relevant, but its digital ecosystem appears stronger at generating awareness and occasion-based visits than at building repeat loyalty among younger, socially active local customers.
+
 ---
 
 ## Target Audience
+
+This case study focuses on a younger, socially active Pittsburgh customer represented through the buyer persona **South Side Sam**.
+
+South Side Sam is a 24-year-old early-career Pittsburgh resident who goes out frequently, especially on weekends and around sports or nightlife-related occasions. He is highly influenced by what he sees on Instagram and TikTok, pays attention to crowd energy and local relevance, and often makes last-minute group decisions about where to go. He values affordability, portion size, recognizable food, and places that feel authentic to the city.
+
+Importantly, Sam is not deciding between Primanti Bros. and nothing. He is deciding between Primanti Bros. and many other local options competing for the same social occasion. He may respect the brand, recognize its place in Pittsburgh culture, and still not choose it first.
+
+That makes him the right audience for this case. He represents the type of customer Primanti Bros. already reaches at the awareness level, but does not always appear to fully convert into repeat, top-of-mind loyalty.
 
 ---
 
