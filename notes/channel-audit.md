@@ -60,3 +60,76 @@ The analysis focuses on identifying patterns in content strategy, engagement, an
 - Limited use of content designed to drive interaction (e.g., prompts, questions, or user participation)  
 - Inconsistent posting cadence may reduce visibility and audience habit formation  
 - Linktree maintenance inconsistencies may create minor friction in user experience  
+
+---
+
+## TikTok Channel Audit
+
+### Overview
+Primanti Bros. demonstrates strong creative capability on TikTok, with several high-performing videos that align well with platform trends and audience expectations. However, the channel lacks consistency and sustained activity, limiting its ability to build momentum or remain top-of-mind for younger, social audiences.
+
+---
+
+### Content Mix
+- Personality-driven content (faces, humor, character-style clips)
+- Food close-ups and product visuals
+- Sports-related content and references
+- Event-based posts (e.g., grand openings)
+- Promotional content (discounts, offers)
+
+Compared to Instagram, TikTok content feels more native to the platform, with greater emphasis on personality and casual, engaging formats rather than purely promotional posts.
+
+---
+
+### Engagement Patterns
+- High-performing content reaches approximately **100K–300K+ views**
+- Mid-tier content performs in the **20K–40K range**
+- Lower-performing content falls around **10K–15K views**
+
+This indicates strong upside potential, as content is capable of reaching large audiences when aligned with platform expectations.
+
+---
+
+### What Performs Best
+- Personality-driven or character-based content
+- Humor and relatable, casual clips
+- Visually engaging or unique concepts
+- Content that feels native to TikTok culture
+
+These formats align closely with how younger audiences discover places to go and make spontaneous decisions.
+
+---
+
+### What Underperforms
+- Static or overly promotional content
+- Traditional ad-style posts
+- Content that appears repurposed rather than created for TikTok
+
+---
+
+### Posting Behavior
+- No consistent posting cadence  
+- Large gaps between uploads  
+- Most recent content appears outdated (last activity around September 2025)
+
+Unlike Instagram, this suggests not just inconsistency but a lack of ongoing channel strategy.
+
+---
+
+### Audience & Discovery Potential
+- Content style suggests appeal to:
+  - younger, social, nightlife-oriented audiences
+  - sports fans
+  - local Pittsburgh community
+
+However, inconsistent posting limits visibility within TikTok’s algorithm, reducing opportunities for discovery and audience growth.
+
+---
+
+### Key Insight
+Primanti Bros. has demonstrated the ability to create engaging, high-performing TikTok content, but does not maintain a consistent presence. As a result, it is not fully leveraging one of the most important platforms for reaching younger, socially driven audiences.
+
+---
+
+### Strategic Implication
+For a persona like South Side Sam, TikTok serves as a primary discovery channel when deciding where to go. Primanti Bros.’ limited and inconsistent presence reduces its ability to stay culturally relevant, appear in real-time decision-making moments, and compete with more active, trend-driven venues.
