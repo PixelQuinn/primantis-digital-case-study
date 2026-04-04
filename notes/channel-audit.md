@@ -415,3 +415,88 @@ but not always the:
 Yelp review patterns across three Pittsburgh locations support the broader business problem:
 
 **Primanti Bros. has strong awareness and cultural equity, but its customer experience does not appear consistently strong enough to fully reinforce repeat behavior among younger, socially active Pittsburgh customers.**
+
+---
+
+## Facebook Channel Audit
+
+### Overview
+Primanti Bros. maintains a large and active Facebook presence that appears to serve a different role than Instagram or TikTok. Rather than functioning primarily as a discovery channel, Facebook appears to operate as a hybrid space for promotions, community conversation, sports-related engagement, and customer feedback.
+
+---
+
+### Content Mix
+- Repurposed content from Instagram appears frequently
+- Food promotions and limited-time menu items
+- Sports-related posts and game-day content
+- Bar environment and in-location videos
+- Promotional and event-based posts
+- Occasional novelty or curiosity-driven items
+
+Compared to TikTok, the content feels less platform-native and more cross-posted. Compared to Instagram, Facebook appears more conversation-driven and community-facing.
+
+---
+
+### Audience Likely Reached
+- Older local audience
+- Longtime fans of the brand
+- Sports-focused followers
+- Existing customers and legacy audience segments
+- Some geographically dispersed followers who still engage with the brand from outside Pittsburgh
+
+---
+
+### Strengths
+- Strong follower base and visible interaction volume
+- Comment activity appears meaningfully higher than Instagram
+- Sports and bar-environment content can generate very strong engagement
+- Facebook supports community-style conversation more than other channels
+- The platform appears useful for maintaining visibility with loyal and older audience segments
+
+---
+
+### Engagement Insights
+- Sports-related content appears to generate the strongest overall interaction, especially when tied to emotionally charged events or live-viewing environments
+- Novelty or curiosity-driven product content can also perform well
+- Some posts generate significantly more comments than Instagram, suggesting Facebook is a more discussion-heavy platform for the brand
+- Engagement quality is mixed: some comments reflect enthusiasm and nostalgia, while others drift off-topic or turn into broader sports debate rather than brand-focused interaction
+- Complaint-oriented comments also appear more visible here, especially around location closures, operations, and quality concerns
+
+---
+
+### Comment Behavior
+- Facebook users appear more willing to comment than on Instagram
+- Comments often include:
+  - nostalgia and longtime brand loyalty
+  - favorite sandwich orders and personal memories
+  - sports banter
+  - off-topic discussion
+  - complaints about store closures or declining quality
+- This suggests Facebook functions partly as a public feedback and sentiment channel, not just a content distribution channel
+
+---
+
+### Posting Patterns
+- Content appears frequent enough to maintain page activity
+- Much of the content seems repurposed from Instagram rather than developed specifically for Facebook
+- This creates consistency in presence, but may limit the platform’s unique value
+
+---
+
+### Gaps / Opportunities
+- Heavy reliance on repurposed Instagram content reduces platform-specific relevance
+- High comment activity is not always a sign of strong brand connection; some interaction is off-topic or complaint-driven
+- Primanti Bros. appears to underutilize comment interaction as a community-building tool
+- More active participation in comments could help humanize the brand, reinforce loyalty, answer customer questions, and better manage sentiment around issues such as closures or quality concerns
+- Selective engagement on high-interest posts could make the page feel more like a two-way community space rather than a one-way promotional feed
+- Facebook appears stronger for retention and conversation than for younger-audience discovery
+
+---
+
+### Key Insight
+Facebook appears to be Primanti Bros.’ strongest platform for public conversation and legacy audience engagement, but much of that engagement is reactive rather than strategically cultivated. The platform supports awareness and loyalty maintenance, but it is less effective as a primary growth engine for younger, socially active audiences.
+
+---
+
+### Strategic Implication
+For a persona like South Side Sam, Facebook is unlikely to be the primary platform driving discovery or spontaneous decision-making. However, it remains important for maintaining brand presence, reinforcing community ties, and surfacing customer sentiment that can influence broader perception.
