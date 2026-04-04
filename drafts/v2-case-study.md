@@ -25,6 +25,7 @@ That makes him the right audience for this case. He represents the type of custo
 ## Methodology
 
 This case study is based on publicly available digital signals and qualitative analysis rather than internal company data.
+The analysis focused on Instagram, TikTok, Facebook, Yelp reviews across three Pittsburgh locations, and the Primanti Bros. website, ordering flow, and FanFare Rewards experience.
 
 The analysis included:
 - social media observation across Instagram, TikTok, and Facebook
@@ -97,7 +98,7 @@ Facebook in particular shows that Primanti Bros. already generates meaningful pu
 Rewards are highly visible, but the current value proposition appears thin beyond the initial incentive. Primanti Bros. should better communicate what members get over time, why it is worth staying engaged, and how rewards tie into real customer behavior. The loyalty layer should feel like part of the brand relationship, not just an account function.
 
 ### 4. Better connect digital visibility to repeat behavior
-The website and ordering flow do a good job converting intent once it exists. The larger opportunity is linking that conversion layer back to repeat engagement. Primanti Bros. should create a clearer loop between social engagement, ordering, rewards, and return visits so that digital interactions do not end at the first order.
+The website and ordering flow do a good job converting intent once it exists. The larger opportunity is linking that conversion layer back to repeat engagement. Primanti Bros. should create a clearer loop between social engagement, ordering, rewards, and return visits so that digital interactions do not end at the first order. This could include post-visit follow-up offers, game-day or neighborhood-based loyalty prompts, and clearer links between social promotions, ordering, and rewards redemption.
 
 ### 5. Reinforce the in-store experience as part of the marketing strategy
 Customer reviews suggest that food, service, and atmosphere consistency still matter significantly in determining whether a customer returns. That means repeat-visit growth is not only a content problem. It is also an execution problem. If Primanti Bros. wants stronger loyalty among younger local customers, digital marketing and real-world experience need to reinforce each other more consistently.
@@ -127,6 +128,21 @@ Customer reviews suggest that food, service, and atmosphere consistency still ma
 - Develop simple repeat-visit campaigns tied to sports, social occasions, or neighborhood identity
 - Build a more connected digital loop in which discovery content, ordering, rewards, and repeat behavior reinforce one another
 
+## Expected Impact
+
+If executed effectively, these recommendations should help Primanti Bros.:
+- strengthen visibility with younger local audiences
+- improve conversion from social interest to visit intent
+- create a more active and responsive community presence
+- better support repeat behavior through a clearer loyalty ecosystem
+- reinforce brand relevance without losing its Pittsburgh identity
+
 ---
 
 ## Executive Summary
+
+Primanti Bros. remains one of Pittsburgh’s most recognizable restaurant brands, with strong cultural equity and a digital presence that spans social media, reviews, website ordering, and loyalty. However, this case study finds that the brand’s current ecosystem is more effective at generating awareness and occasion-based visits than at building repeat loyalty among younger, socially active local customers.
+
+The strongest performance signals appear when Primanti Bros. leans into Pittsburgh identity, sports, humor, and social context. Instagram and TikTok show the brand can attract attention, but TikTok is underutilized as a discovery engine. Facebook supports meaningful public conversation, but the brand appears to engage less than it could in ways that would strengthen loyalty and trust. The website and ordering flow convert intent efficiently, but FanFare Rewards feels more functional than compelling. Yelp patterns across multiple Pittsburgh locations suggest that customer experience inconsistency may further weaken repeat behavior.
+
+Taken together, these findings suggest that Primanti Bros. does not have an awareness problem. It has a loyalty-development problem. The opportunity is not to reinvent the brand, but to modernize how it is discovered, discussed, and reinforced across the customer journey so that younger customers are more likely to choose it repeatedly, not just recognize it.
