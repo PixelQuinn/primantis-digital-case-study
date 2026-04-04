@@ -133,3 +133,285 @@ Primanti Bros. has demonstrated the ability to create engaging, high-performing 
 
 ### Strategic Implication
 For a persona like South Side Sam, TikTok serves as a primary discovery channel when deciding where to go. Primanti Bros.’ limited and inconsistent presence reduces its ability to stay culturally relevant, appear in real-time decision-making moments, and compete with more active, trend-driven venues.
+
+---
+
+### Yelp / Review Analysis
+
+**Locations analyzed:**
+- South Side (primary)
+- Strip District (flagship comparison)
+- Market Square / Downtown (consistency check)
+
+**Why multiple locations were used:**  
+Because Primanti Bros. operates as a multi-location brand, review analysis across several Pittsburgh locations provides a stronger view of customer experience consistency than relying on a single store. South Side was selected as the primary location because it best aligns with the target younger, socially active audience. Strip District was included as a flagship comparison to capture the brand’s destination and heritage appeal. Market Square was added as a downtown consistency check to evaluate how the brand performs in a more central, convenience-driven setting.
+
+---
+
+#### Cross-Location Themes Identified
+
+Across all three locations, several patterns consistently appear:
+
+- Strong Pittsburgh identity and cultural relevance
+- High awareness as a “must-try” restaurant
+- Frequent praise for atmosphere, size, value, and novelty
+- Recurring criticism around dryness, filler-heavy sandwiches, soggy fries, blandness, and inconsistent service
+- The brand often performs better as an experience, occasion, or social stop than as a consistently preferred food choice
+
+**Working cross-location insight:**  
+Primanti Bros. appears to have strong awareness and occasion-based appeal, but customer experience is not consistently strong enough to fully support repeat loyalty.
+
+---
+
+#### Location 1: South Side (Primary)
+
+**Why this location matters:**  
+The South Side location provides a better view into how Primanti Bros. performs with younger, socially active local customers than the flagship Strip District location. It is more closely tied to nightlife, happy hour, sports viewing, and repeat local traffic.
+
+##### Key Themes
+
+**1. Strong social and game-day positioning**
+- Reviews frequently highlight:
+  - happy hour
+  - beer specials
+  - game-day appeal
+  - bartenders
+  - late-night or pre-going-out relevance
+- Several reviews frame the location as a good place to watch games, meet up, or stop before continuing a night out
+
+**Insight:**  
+South Side performs strongly as a **social occasion venue**, especially for sports and bar-oriented traffic.
+
+---
+
+**2. Food quality is inconsistent**
+- Positive reviews mention:
+  - hearty sandwiches
+  - good Reubens and onion rings
+  - strong slaw
+  - decent value
+- Negative reviews repeatedly mention:
+  - dry sandwiches
+  - too little meat
+  - soggy fries
+  - weak wings
+  - inconsistent execution
+
+**Insight:**  
+The food experience is inconsistent enough that it may not reliably convert social visits into repeat loyalty.
+
+---
+
+**3. Service and operations are uneven**
+- Some reviews praise:
+  - friendly bartenders
+  - good menu guidance
+  - welcoming service
+- Others mention:
+  - long waits
+  - no drink refills
+  - outdated specials signage
+  - forgotten items
+  - operational sloppiness
+  - poor communication
+
+**Insight:**  
+Service inconsistency is a meaningful issue for a location that depends on repeat, neighborhood, and nightlife-driven traffic.
+
+---
+
+**4. Atmosphere is an asset, but upkeep can undermine it**
+- Positive comments describe:
+  - a fun dive-bar vibe
+  - strong sports-bar energy
+  - a casual, local feel
+- Negative comments describe:
+  - cleanliness issues
+  - bathroom problems
+  - maintenance issues
+
+**Insight:**  
+The atmosphere helps create authenticity, but when cleanliness and maintenance dip too far, it weakens the overall experience.
+
+---
+
+**South Side Takeaway**  
+South Side aligns well with the target younger local audience in terms of sports culture, happy hour, and social occasion usage. However, the location appears stronger at attracting people for the setting and occasion than at delivering a consistently reliable food-and-service experience that would make it a top-of-mind repeat choice.
+
+---
+
+#### Location 2: Strip District (Flagship Comparison)
+
+**Why this location matters:**  
+The Strip District location functions as the flagship and is more heavily tied to Primanti Bros.’ cultural identity, tourist traffic, and heritage value. It is useful for understanding how the brand performs as a destination.
+
+##### Key Themes
+
+**1. Strong “must-try Pittsburgh” appeal**
+- Frequently described as:
+  - iconic
+  - a Pittsburgh institution
+  - a must-visit
+  - part of the authentic yinzer experience
+- Reviews often come from:
+  - tourists
+  - first-time visitors
+  - sports travelers
+  - business visitors
+
+**Insight:**  
+The Strip District location benefits heavily from brand equity, tourism, and local legend status.
+
+---
+
+**2. Atmosphere often carries the experience**
+- Positive reviews often focus on:
+  - murals
+  - dive-bar charm
+  - old-school vibe
+  - sports-bar setting
+  - local character
+- For many visitors, the experience matters as much as or more than the sandwich itself
+
+**Insight:**  
+At the flagship location, the environment and story are major parts of the value proposition.
+
+---
+
+**3. Food receives mixed but generally better flagship tolerance**
+- Positive comments include:
+  - big portions
+  - fluffy bread
+  - strong slaw
+  - satisfying, messy sandwiches
+  - good value
+- Negative comments still appear around:
+  - dryness
+  - too many fries
+  - lack of sauce
+  - novelty over true quality
+
+**Insight:**  
+The flagship location benefits from stronger “I’m glad I tried it” sentiment, but still shows recurring product-level weaknesses.
+
+---
+
+**4. Repeat-visit tension is still present**
+- A common pattern is:
+  - “must try once”
+  - “glad I went”
+  - “would bring someone else”
+  - but not necessarily “I’d come back often”
+- This appears even in otherwise positive reviews
+
+**Insight:**  
+Even at the brand’s most iconic location, Primanti Bros. sometimes performs more like a cultural landmark than a high-loyalty favorite.
+
+---
+
+**Strip District Takeaway**  
+The Strip District reinforces Primanti Bros.’ strength as a flagship Pittsburgh experience. It performs well as a destination and memory-making location, but the same novelty-versus-loyalty tension still appears in reviews.
+
+---
+
+#### Location 3: Market Square / Downtown (Consistency Check)
+
+**Why this location matters:**  
+The Market Square location offers a useful contrast to both South Side and Strip District. It reflects a more downtown, convenience-driven environment shaped by lunch traffic, after-work gatherings, patio use, takeout, and central-city foot traffic.
+
+##### Key Themes
+
+**1. Strong downtown convenience and group-occasion appeal**
+- Reviews frequently reference:
+  - central location
+  - patio seating
+  - lunch traffic
+  - after-work gatherings
+  - team meetups
+  - easy access from hotels, offices, and city attractions
+- Several reviews frame the location as a practical downtown stop rather than a pure destination trip
+
+**Insight:**  
+Market Square appears to perform well as a **convenient downtown social and lunch location**, especially for visitors, coworkers, and casual group outings.
+
+---
+
+**2. Service and operations appear somewhat steadier, but not flawless**
+- Positive reviews often mention:
+  - friendly service
+  - quick seating
+  - efficient staff
+  - strong takeout timing
+  - a “well oiled machine” feeling during good visits
+- Negative reviews still include:
+  - ignored guests at the bar
+  - long waits during busy periods
+  - incorrect orders
+  - inconsistent attentiveness
+
+**Insight:**  
+Market Square appears somewhat more operationally reliable than South Side in several reviews, but still shows noticeable inconsistency.
+
+---
+
+**3. Food sentiment is mixed in a familiar way**
+- Positive reviews mention:
+  - huge sandwiches
+  - fresh bread
+  - satisfying portions
+  - good value
+  - strong wings, onion rings, or specific sandwich choices
+- Negative reviews continue the same recurring brand themes:
+  - blandness
+  - not enough meat
+  - bread-heavy sandwiches
+  - fries needing more seasoning or crispness
+  - “worth trying” but not exceptional
+
+**Insight:**  
+Market Square confirms that the brand’s core product tension is not isolated to one location. The sandwiches are often satisfying and memorable, but not consistently distinctive enough to avoid “good, not great” reactions.
+
+---
+
+**4. Atmosphere supports the downtown experience, with some tradeoffs**
+- Positive comments highlight:
+  - patio seating
+  - outdoor people-watching
+  - lively downtown setting
+  - bar energy
+- Negative comments mention:
+  - small interior footprint
+  - long waits during peak periods
+  - occasional outdoor annoyances or atmosphere drawbacks
+
+**Insight:**  
+The location benefits from its downtown setting and visibility, but the environment is more functional and convenience-driven than emotionally distinctive.
+
+---
+
+**Market Square Takeaway**  
+Market Square supports the idea that Primanti Bros. works well as an accessible, central-city occasion spot for lunch, visitors, and casual gatherings. However, it reinforces the same broader issue: the brand generates strong trial and situational appeal, but not always the level of product enthusiasm or consistency needed to create stronger repeat preference.
+
+---
+
+#### Working Combined Insight
+
+Across South Side, Strip District, and Market Square, Primanti Bros. appears to succeed in attracting customers through cultural identity, local relevance, and occasion-based appeal. However, recurring concerns around food consistency, blandness, service variability, and experience execution suggest that the brand is stronger at generating **trial and situational visits** than consistently earning **repeat local loyalty**.
+
+For a persona like **South Side Sam**, this means Primanti Bros. may fit the:
+- game-day decision
+- happy hour decision
+- “where should we go tonight?” decision
+- downtown lunch or meetup decision
+
+but not always the:
+- top-of-mind favorite
+- consistently reliable repeat choice
+
+---
+
+#### Current Yelp Implication for the Case Study
+
+Yelp review patterns across three Pittsburgh locations support the broader business problem:
+
+**Primanti Bros. has strong awareness and cultural equity, but its customer experience does not appear consistently strong enough to fully reinforce repeat behavior among younger, socially active Pittsburgh customers.**
