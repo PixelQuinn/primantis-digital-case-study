@@ -24,6 +24,17 @@ That makes him the right audience for this case. He represents the type of custo
 
 ## Methodology
 
+This case study is based on publicly available digital signals and qualitative analysis rather than internal company data.
+
+The analysis included:
+- social media observation across Instagram, TikTok, and Facebook
+- review analysis across multiple Pittsburgh Yelp locations
+- website and order-flow evaluation
+- FanFare Rewards review
+- persona-based interpretation grounded in observed customer behavior patterns
+
+The goal of this methodology was not to estimate precise conversion rates, but to identify how Primanti Bros. currently appears to function across discovery, consideration, conversion, and retention touchpoints. The resulting recommendations are therefore directional and strategy-focused, based on observed digital behavior, public engagement signals, and customer sentiment patterns.
+
 ---
 
 ## Customer Decision Funnel
