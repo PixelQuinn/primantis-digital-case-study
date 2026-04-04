@@ -500,3 +500,111 @@ Facebook appears to be Primanti Bros.’ strongest platform for public conversat
 
 ### Strategic Implication
 For a persona like South Side Sam, Facebook is unlikely to be the primary platform driving discovery or spontaneous decision-making. However, it remains important for maintaining brand presence, reinforcing community ties, and surfacing customer sentiment that can influence broader perception.
+
+---
+
+## Website + FanFare Rewards Audit
+
+### Overview
+Primanti Bros.’ website ecosystem appears to function primarily as a transactional and conversion-focused hub. Its strongest calls to action are tied to ordering, finding a location, viewing menus, catering, and joining FanFare Rewards. Rather than acting as a discovery-first brand experience, the site is structured to capture existing intent and move users toward immediate action.
+
+---
+
+### Primary Site Priorities
+- Order now
+- Find a location
+- View menu
+- Join FanFare Rewards
+- Catering
+- Gift cards
+- Careers
+
+These priorities suggest the website is designed more for utility and conversion than for storytelling or deeper brand engagement.
+
+---
+
+### Website Role
+- Conversion hub for users already interested in Primanti Bros.
+- Utility layer for ordering, locating stores, and accessing offers
+- Entry point into the FanFare Rewards ecosystem
+- Support tool for group occasions through catering and gift cards
+
+---
+
+### Observed Strengths
+- Clear and prominent calls to action across the homepage
+- Ordering and location access are easy to find
+- Rewards are heavily promoted and integrated into the homepage
+- Brand visuals still reflect Primanti Bros.’ food-and-bar identity, even in a transactional environment
+- The order flow is relatively straightforward and easy to begin from a user perspective
+
+---
+
+### Order Flow Observations
+- Users can quickly move from homepage to ordering with a prominent “Order Now” call to action
+- The ordering system makes pickup vs. delivery clear immediately
+- Location search is functional and intuitive, making it easy to select a nearby store
+- Pickup availability and estimated timing are surfaced early, reducing uncertainty
+- Once a location is selected, the menu is easy to scan by category
+- Popular items are highlighted with signals like “Most Ordered,” which supports faster decision-making
+- The menu is highly visual and built for quick add-to-cart behavior
+- The flow supports customization and convenience well, including add-ons, sauces, condiments, and beer-to-go where available
+
+---
+
+### Menu Experience
+- The online menu is broad and structured around clear categories such as:
+  - local favorites
+  - fan favorites
+  - almost famous sandwiches
+  - tall boy sandwiches
+  - wings and tenders
+  - loaded fries
+  - salads
+  - condiments and sauces
+- The menu supports both classic Primanti Bros. identity and broader bar-food convenience
+- Visual presentation makes the experience feel easy and familiar rather than overwhelming
+- The order flow appears optimized for speed and ease more than storytelling or persuasion
+
+---
+
+### FanFare Rewards Observations
+- Rewards messaging is highly visible across the site
+- The strongest offer appears to be the sign-up incentive
+- The rewards experience emphasizes:
+  - joining
+  - registering a card
+  - logging in
+  - checking balance or account activity
+  - referrals
+- Limited detail is provided about the broader value of the program beyond basic enrollment and redemption
+- The experience feels more functional than relationship-building
+
+---
+
+### Audience Likely Reached
+- Existing customers already considering a visit or purchase
+- Returning customers looking for deals, ordering convenience, or rewards
+- Users with high purchase intent
+- Group planners using catering or gift cards
+- Less likely to be a discovery tool for younger first-time audiences
+
+---
+
+### Key Insight
+The website and ordering ecosystem appear effective at capturing and converting existing intent. However, FanFare Rewards feels thinner and less persuasive as a long-term loyalty proposition. Together, the system is built to support transactions and repeat purchases mechanically, but not necessarily to deepen emotional loyalty or make the brand feel more compelling over time.
+
+---
+
+### Gaps / Opportunities
+- Rewards are highly visible, but the value proposition feels thin beyond the initial sign-up incentive
+- FanFare appears more like a utility program than a compelling loyalty experience
+- Limited explanation of what makes the rewards program worth returning to regularly
+- The digital ecosystem is stronger at helping users place an order than at building stronger attachment to the brand
+- The site is more transactional than experiential, which may limit its effectiveness with younger audiences who respond to stronger storytelling and social proof
+- Opportunity exists to better connect rewards, app usage, and social/community engagement into one clearer repeat-visit ecosystem
+
+---
+
+### Strategic Implication
+For a persona like South Side Sam, the website is unlikely to create interest on its own, but it can effectively support the final stage of decision-making once interest already exists. The current digital ecosystem seems stronger at converting attention into an order than at building the kind of loyalty narrative that would make Primanti Bros. feel like a repeated, top-of-mind choice.
