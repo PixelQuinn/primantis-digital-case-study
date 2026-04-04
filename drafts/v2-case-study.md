@@ -79,6 +79,10 @@ Review patterns across multiple Pittsburgh locations suggest that while Primanti
 
 ## Core Strategic Problem
 
+Primanti Bros. appears to have strong brand awareness, cultural relevance, and occasion-based appeal, but its current digital and customer experience ecosystem is stronger at generating trial and situational visits than at building repeat loyalty among younger, socially active Pittsburgh customers.
+
+In practical terms, the brand can still get attention. It can still generate interest. It can still convert intent into an order. But the path from awareness to repeated preference is weaker than it should be. Discovery is uneven, community interaction is underutilized, rewards are visible but thin, and customer experience inconsistency reduces the likelihood that younger local customers will make Primanti Bros. a regular choice rather than an occasional one.
+
 ---
 
 ## Recommendations
