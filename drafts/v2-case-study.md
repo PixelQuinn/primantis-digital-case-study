@@ -35,6 +35,21 @@ The strongest weakness in the funnel appears between consideration and loyalty. 
 
 ## Key Findings
 
+### 1. Primanti Bros. performs best when it leans into Pittsburgh identity, sports, and social context.
+Across channels, the strongest engagement signals are tied to local culture, sports moments, and socially relevant content rather than generic product promotion.
+
+### 2. TikTok is the clearest missed discovery opportunity.
+Primanti Bros. has shown it can create content that performs on TikTok, but inconsistent posting limits its visibility with younger audiences who use short-form video to decide where to go.
+
+### 3. Facebook shows strong community conversation, but brand interaction is underutilized.
+The platform generates meaningful comment activity, nostalgia, and public feedback, but Primanti Bros. appears to engage less than it could in ways that would strengthen loyalty and trust.
+
+### 4. The website converts intent effectively, but FanFare Rewards does not strongly deepen loyalty.
+The digital ecosystem is effective at helping users order, find a location, and browse the menu, but the rewards program feels more functional than compelling.
+
+### 5. Customer experience inconsistency weakens repeat behavior.
+Review patterns across multiple Pittsburgh locations suggest that while Primanti Bros. benefits from strong awareness and occasion-based appeal, inconsistency in food, service, and environment may reduce repeat local loyalty.
+
 ---
 
 ## Core Strategic Problem
