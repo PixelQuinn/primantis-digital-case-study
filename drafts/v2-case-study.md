@@ -87,6 +87,21 @@ In practical terms, the brand can still get attention. It can still generate int
 
 ## Recommendations
 
+### 1. Build a stronger discovery engine around platform-native content
+Primanti Bros. should increase its use of short-form, personality-driven, in-the-moment content, especially on TikTok and Instagram. The strongest engagement signals already come from sports, local culture, humor, and social-context content. Rather than leaning too heavily on static promotions, the brand should systematize content that shows real bar energy, real people, game-day atmosphere, and authentic Pittsburgh relevance.
+
+### 2. Treat social comments as a community channel, not just a reaction field
+Facebook in particular shows that Primanti Bros. already generates meaningful public conversation, but the brand does not appear to engage as actively as it could. More consistent participation in comments would help strengthen loyalty, answer questions, reinforce brand personality, and better manage negative sentiment around closures, quality concerns, or customer frustration.
+
+### 3. Make FanFare Rewards feel like a loyalty experience, not just a sign-up utility
+Rewards are highly visible, but the current value proposition appears thin beyond the initial incentive. Primanti Bros. should better communicate what members get over time, why it is worth staying engaged, and how rewards tie into real customer behavior. The loyalty layer should feel like part of the brand relationship, not just an account function.
+
+### 4. Better connect digital visibility to repeat behavior
+The website and ordering flow do a good job converting intent once it exists. The larger opportunity is linking that conversion layer back to repeat engagement. Primanti Bros. should create a clearer loop between social engagement, ordering, rewards, and return visits so that digital interactions do not end at the first order.
+
+### 5. Reinforce the in-store experience as part of the marketing strategy
+Customer reviews suggest that food, service, and atmosphere consistency still matter significantly in determining whether a customer returns. That means repeat-visit growth is not only a content problem. It is also an execution problem. If Primanti Bros. wants stronger loyalty among younger local customers, digital marketing and real-world experience need to reinforce each other more consistently.
+
 ---
 
 ## 30-60-90 Day Plan
