@@ -24,8 +24,7 @@ That makes him the right audience for this case. He represents the type of custo
 
 ## Methodology
 
-This case study is based on publicly available digital signals and qualitative analysis rather than internal company data.
-The analysis focused on Instagram, TikTok, Facebook, Yelp reviews across three Pittsburgh locations, and the Primanti Bros. website, ordering flow, and FanFare Rewards experience.
+This case study is based on publicly available digital signals and qualitative analysis rather than internal company data, with a focus on Instagram, TikTok, Facebook, Yelp reviews across three Pittsburgh locations, and the Primanti Bros. website, ordering flow, and FanFare Rewards experience.
 
 The analysis included:
 - social media observation across Instagram, TikTok, and Facebook
@@ -136,6 +135,8 @@ If executed effectively, these recommendations should help Primanti Bros.:
 - create a more active and responsive community presence
 - better support repeat behavior through a clearer loyalty ecosystem
 - reinforce brand relevance without losing its Pittsburgh identity
+
+Together, these changes would help Primanti Bros. better align its digital presence with how younger Pittsburgh customers discover, evaluate, and return to local dining brands.
 
 ---
 
