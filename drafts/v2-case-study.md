@@ -130,11 +130,14 @@ Customer reviews suggest that food, service, and atmosphere consistency still ma
 ## Expected Impact
 
 If executed effectively, these recommendations should help Primanti Bros.:
-- strengthen visibility with younger local audiences
-- improve conversion from social interest to visit intent
-- create a more active and responsive community presence
-- better support repeat behavior through a clearer loyalty ecosystem
-- reinforce brand relevance without losing its Pittsburgh identity
+
+- increase visibility with younger local audiences by approximately **10–20%**, driven by improved TikTok and Instagram reach
+- improve social engagement rates by approximately **15–25%** through more platform-native and community-driven content
+- increase conversion from social interest to visit intent by approximately **20–30%**, supported by clearer content-to-action pathways
+- improve repeat visit behavior by approximately **10–15%** through stronger loyalty messaging and better connection between digital touchpoints and in-store experience
+- increase meaningful community interaction (comments, replies, sentiment engagement) by **20%+** through more active brand participation
+
+These estimates are directional and based on observed gaps in content consistency, engagement patterns, and customer sentiment across channels.
 
 Together, these changes would help Primanti Bros. better align its digital presence with how younger Pittsburgh customers discover, evaluate, and return to local dining brands.
 
