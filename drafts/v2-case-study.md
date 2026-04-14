@@ -102,6 +102,9 @@ The website and ordering flow do a good job converting intent once it exists. Th
 ### 5. Reinforce the in-store experience as part of the marketing strategy
 Customer reviews suggest that food, service, and atmosphere consistency still matter significantly in determining whether a customer returns. That means repeat-visit growth is not only a content problem. It is also an execution problem. If Primanti Bros. wants stronger loyalty among younger local customers, digital marketing and real-world experience need to reinforce each other more consistently.
 
+**Connection to Problem:**  
+Given that Primanti Bros. struggles to consistently convert awareness into repeat loyalty, strengthening discovery through more relevant and engaging content increases the likelihood of initial visits that can later be reinforced into repeat behavior.
+
 ---
 
 ## 30-60-90 Day Plan
