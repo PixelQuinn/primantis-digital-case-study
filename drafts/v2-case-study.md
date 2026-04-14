@@ -107,6 +107,20 @@ Given that Primanti Bros. struggles to consistently convert awareness into repea
 
 ---
 
+## Assumptions
+
+This analysis is based on several key assumptions:
+
+- Younger customers rely heavily on short-form social media (TikTok, Instagram) for discovery and decision-making
+- Platform algorithms reward consistent, engaging, and native content over promotional or repurposed material
+- Increased engagement and visibility can meaningfully influence real-world visit decisions for casual dining
+- Loyalty programs require clear, ongoing value to influence repeat behavior
+- Customer experience consistency is a critical driver of repeat visits in restaurant environments
+
+These assumptions are grounded in observed platform behavior, user interaction patterns, and general digital marketing principles, but may vary based on internal business factors not available in this analysis.
+
+---
+
 ## 30-60-90 Day Plan
 
 ### First 30 Days
