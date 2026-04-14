@@ -100,20 +100,32 @@ In practical terms, the brand can still get attention. It can still generate int
 ### 1. Build a stronger discovery engine around platform-native content
 Primanti Bros. should increase its use of short-form, personality-driven, in-the-moment content, especially on TikTok and Instagram. The strongest engagement signals already come from sports, local culture, humor, and social-context content. Rather than leaning too heavily on static promotions, the brand should systematize content that shows real bar energy, real people, game-day atmosphere, and authentic Pittsburgh relevance.
 
+**Connection to Problem:**  
+Given that Primanti Bros. struggles to convert awareness into repeat loyalty, strengthening discovery through more relevant and engaging content increases the likelihood of attracting younger customers into the funnel and initiating first visits.
+
 ### 2. Treat social comments as a community channel, not just a reaction field
 Facebook in particular shows that Primanti Bros. already generates meaningful public conversation, but the brand does not appear to engage as actively as it could. More consistent participation in comments would help strengthen loyalty, answer questions, reinforce brand personality, and better manage negative sentiment around closures, quality concerns, or customer frustration.
+
+**Connection to Problem:**  
+Because Primanti Bros. generates meaningful public conversation but underutilizes engagement, increasing interaction in comments helps strengthen relationships and build the kind of brand connection that supports repeat visits.
 
 ### 3. Make FanFare Rewards feel like a loyalty experience, not just a sign-up utility
 Rewards are highly visible, but the current value proposition appears thin beyond the initial incentive. Primanti Bros. should better communicate what members get over time, why it is worth staying engaged, and how rewards tie into real customer behavior. The loyalty layer should feel like part of the brand relationship, not just an account function.
 
+**Connection to Problem:**  
+Since FanFare Rewards is visible but not strongly compelling, improving the loyalty experience helps convert one-time visits into repeat behavior and strengthens long-term customer retention.
+
 ### 4. Better connect digital visibility to repeat behavior
 The website and ordering flow do a good job converting intent once it exists. The larger opportunity is linking that conversion layer back to repeat engagement. Primanti Bros. should create a clearer loop between social engagement, ordering, rewards, and return visits so that digital interactions do not end at the first order. This could include post-visit follow-up offers, game-day or neighborhood-based loyalty prompts, and clearer links between social promotions, ordering, and rewards redemption.
+
+**Connection to Problem:**  
+Because Primanti Bros. converts existing intent effectively but lacks a strong retention loop, better connecting digital interactions to repeat engagement helps turn initial visits into ongoing customer relationships.
 
 ### 5. Reinforce the in-store experience as part of the marketing strategy
 Customer reviews suggest that food, service, and atmosphere consistency still matter significantly in determining whether a customer returns. That means repeat-visit growth is not only a content problem. It is also an execution problem. If Primanti Bros. wants stronger loyalty among younger local customers, digital marketing and real-world experience need to reinforce each other more consistently.
 
 **Connection to Problem:**  
-Given that Primanti Bros. struggles to consistently convert awareness into repeat loyalty, strengthening discovery through more relevant and engaging content increases the likelihood of initial visits that can later be reinforced into repeat behavior.
+Given that customer experience inconsistency weakens repeat behavior, improving in-store execution ensures that digital interest translates into positive experiences that encourage customers to return.
 
 ---
 
