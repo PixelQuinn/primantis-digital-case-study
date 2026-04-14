@@ -1,5 +1,15 @@
 # Primanti Bros. Digital Engagement Case Study
 
+## Executive Summary
+
+Primanti Bros. remains one of Pittsburgh’s most recognizable restaurant brands, with strong cultural equity and a digital presence that spans social media, reviews, website ordering, and loyalty. However, this case study finds that the brand’s current ecosystem is more effective at generating awareness and occasion-based visits than at building repeat loyalty among younger, socially active local customers.
+
+The strongest performance signals appear when Primanti Bros. leans into Pittsburgh identity, sports, humor, and social context. Instagram and TikTok show the brand can attract attention, but TikTok is underutilized as a discovery engine. Facebook supports meaningful public conversation, but the brand appears to engage less than it could in ways that would strengthen loyalty and trust. The website and ordering flow convert intent efficiently, but FanFare Rewards feels more functional than compelling. Yelp patterns across multiple Pittsburgh locations suggest that customer experience inconsistency may further weaken repeat behavior.
+
+Taken together, these findings suggest that Primanti Bros. does not have an awareness problem. It has a loyalty-development problem. The opportunity is not to reinvent the brand, but to modernize how it is discovered, discussed, and reinforced across the customer journey so that younger customers are more likely to choose it repeatedly, not just recognize it.
+
+---
+
 ## Business Context
 
 Primanti Bros. is one of Pittsburgh’s most recognizable restaurant brands, with strong local awareness, long-standing cultural relevance, and a clear association with the city’s sports, nightlife, and working-class identity. Its digital presence reflects that legacy through sports-driven content, food promotions, bar-focused imagery, and loyalty-based calls to action.
@@ -192,13 +202,3 @@ To evaluate the effectiveness of these recommendations, Primanti Bros. should mo
 - Shifting toward more casual or personality-driven content could risk inconsistency with brand tone if not managed carefully
 - Greater engagement in comments may expose the brand to more visible criticism if not handled appropriately
 - Improvements in digital strategy may not fully translate into repeat visits without corresponding improvements in in-store experience
-
----
-
-## Executive Summary
-
-Primanti Bros. remains one of Pittsburgh’s most recognizable restaurant brands, with strong cultural equity and a digital presence that spans social media, reviews, website ordering, and loyalty. However, this case study finds that the brand’s current ecosystem is more effective at generating awareness and occasion-based visits than at building repeat loyalty among younger, socially active local customers.
-
-The strongest performance signals appear when Primanti Bros. leans into Pittsburgh identity, sports, humor, and social context. Instagram and TikTok show the brand can attract attention, but TikTok is underutilized as a discovery engine. Facebook supports meaningful public conversation, but the brand appears to engage less than it could in ways that would strengthen loyalty and trust. The website and ordering flow convert intent efficiently, but FanFare Rewards feels more functional than compelling. Yelp patterns across multiple Pittsburgh locations suggest that customer experience inconsistency may further weaken repeat behavior.
-
-Taken together, these findings suggest that Primanti Bros. does not have an awareness problem. It has a loyalty-development problem. The opportunity is not to reinvent the brand, but to modernize how it is discovered, discussed, and reinforced across the customer journey so that younger customers are more likely to choose it repeatedly, not just recognize it.
