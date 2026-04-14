@@ -160,6 +160,41 @@ Together, these changes would help Primanti Bros. better align its digital prese
 
 ---
 
+## Key Metrics
+
+To evaluate the effectiveness of these recommendations, Primanti Bros. should monitor:
+
+**Discovery Metrics**
+- Reach and impressions (Instagram, TikTok)
+- Follower growth rate
+- Video views and completion rates
+
+**Engagement Metrics**
+- Engagement rate (likes, comments, shares)
+- Comment volume and response rate
+- Sentiment trends in comments and reviews
+
+**Conversion Metrics**
+- Click-through rate from social to ordering
+- Online order volume
+- Location search and “order now” interactions
+
+**Retention Metrics**
+- Repeat visit frequency (if available)
+- FanFare Rewards sign-ups and usage
+- Reward redemption rates
+
+---
+
+## Risks and Trade-Offs
+
+- Increased content production may require additional time, budget, or staffing resources
+- Shifting toward more casual or personality-driven content could risk inconsistency with brand tone if not managed carefully
+- Greater engagement in comments may expose the brand to more visible criticism if not handled appropriately
+- Improvements in digital strategy may not fully translate into repeat visits without corresponding improvements in in-store experience
+
+---
+
 ## Executive Summary
 
 Primanti Bros. remains one of Pittsburgh’s most recognizable restaurant brands, with strong cultural equity and a digital presence that spans social media, reviews, website ordering, and loyalty. However, this case study finds that the brand’s current ecosystem is more effective at generating awareness and occasion-based visits than at building repeat loyalty among younger, socially active local customers.
